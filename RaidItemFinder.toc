@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Raid Item Finder
+## Notes: Показывает в подсказке, у кого есть предмет (по данным .raiditemall)
+## Author: Чмородинка
+## Version: 1.0
+## SavedVariables: RaidItemFinderDB
+
+RaidItemFinder.lua
